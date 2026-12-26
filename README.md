@@ -15,7 +15,7 @@ RebateLab is a working sales engineering prototype for a media platform's partne
 1. Open **Cobalt Media**. Qwen3.5 2B suspects duplicate spend. Select **Compare 4B replay**. The second model sees a missing invoice. Both leave the calculated rebate at $7,920.
 2. Select **Include late invoice**. An independent settlement record moves spend from $396,000 to $408,000. The whole-quarter rate jumps from 2% to 3%. Inspect **Policy**, **Decision trace** and the exported case.
 3. Open **Evidence lab → Below tier**. The ledger now closes at $399,999.99. Add one cent to the invoice in the JSON. Watch the rate change while the unmatched claim remains blocked.
-4. In [Evaluation](https://murcuhuang.github.io/RebateLab/#evaluation), inspect the two cases where both models made the same mistake. In [Pilot case](https://murcuhuang.github.io/RebateLab/#pilot), switch from Network to Platform and change the assisted share to zero. The buying recommendation updates in the [briefing](docs/briefing.pdf) view online.
+4. In [Evaluation](https://murcuhuang.github.io/RebateLab/#evaluation), inspect the two cases where both models made the same mistake. In [Pilot case](https://murcuhuang.github.io/RebateLab/#pilot), switch from Network to Platform and change the assisted share to zero. Click **Present this scenario** to see the buying recommendation update in the briefing.
 
 ## Three decisions
 

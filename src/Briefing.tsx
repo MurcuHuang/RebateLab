@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useLayoutEffect } from "react";
 import { ArrowLeft, ArrowRight, Printer } from "lucide-react";
 import { economics, type Assumptions } from "./domain/economics.ts";
 import { cases } from "./domain/cases.ts";
@@ -105,7 +105,7 @@ export function Briefing({ a }: { a: Assumptions }) {
       ),
     },
   ];
-  useEffect(() => {
+  useLayoutEffect(() => {
     const handle = (e: KeyboardEvent) => {
       if (e.key === "ArrowRight") show((x) => Math.min(x + 1, slides.length - 1));
       if (e.key === "ArrowLeft") show((x) => Math.max(0, x - 1));

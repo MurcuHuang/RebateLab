@@ -37,6 +37,8 @@ try {
   await frame(4);
   await page.getByRole("button", { name: "Platform" }).click();
   await frame(3.5);
+  // Keep the printable brief aligned with the README and field guide's Network scenario.
+  await page.getByRole("button", { name: "Network" }).click();
   await page.getByRole("link", { name: "Briefing" }).click();
   await page.locator(".slide.current").waitFor();
   await page.pdf({ path: "docs/briefing.pdf", preferCSSPageSize: true, printBackground: true });

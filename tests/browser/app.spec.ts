@@ -88,7 +88,11 @@ test("commercial sensitivity changes the decision and briefing", async ({ page }
   await page.getByLabel("Assisted share (%)").fill("0");
   await expect(page.locator(".hero")).toContainText("Hold");
   await page.getByText("Present this scenario").click();
-  for (let i = 0; i < 4; i++) await page.keyboard.press("ArrowRight");
+  await expect(page.locator(".controls")).toContainText("1 / 6");
+  for (let i = 2; i <= 5; i++) {
+    await page.keyboard.press("ArrowRight");
+    await expect(page.locator(".controls")).toContainText(i + " / 6");
+  }
   await expect(page.locator(".slide.current")).toContainText("buyer should wait");
 });
 for (const width of [1440, 1024, 768, 390, 320]) {
