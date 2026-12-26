@@ -1,0 +1,116 @@
+dialog {
+  width: min(960px, 94%);
+  max-height: 92dvh;
+  background: white;
+  color: var(--ink);
+  border: 0;
+  border-radius: 16px;
+  padding: 26px;
+  box-shadow: 0 12px 64px #01092455;
+}
+dialog::backdrop {
+  background: #101a38a6;
+}
+dialog h2 {
+  font-size: 22px;
+}
+dialog p {
+  font-size: 13px;
+  margin: 12px 0;
+}
+dialog p.row-new {
+  padding: 10px;
+  border-radius: 8px;
+}
+.presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0;
+}
+.presets button {
+  border-radius: 8px;
+  font-size: 12px;
+  padding: 7px 10px;
+  background: #eff2f8;
+}
+.presets [aria-pressed="true"] {
+  color: white;
+  background: var(--blue);
+}
+.labgrid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 24px;
+  overflow-wrap: anywhere;
+}
+.labgrid > div {
+  min-width: 0;
+}
+.labgrid > div + div {
+  max-height: 450px;
+  overflow: auto;
+}
+.labgrid textarea {
+  background: #14213f;
+  color: #e3ecff;
+  padding: 16px;
+  border: 0;
+  border-radius: 9px;
+  font:
+    12px/1.6 IBM,
+    monospace;
+  width: 100%;
+  height: min(45vh, 420px);
+  resize: vertical;
+}
+.labgrid .sectionhead {
+  margin-top: 8px;
+}
+.file {
+  position: relative;
+  cursor: pointer;
+}
+.file input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.file:focus-within {
+  outline: 2px solid var(--blue);
+}
+@media (max-width: 720px) {
+  .labgrid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .labgrid textarea {
+    height: 160px;
+  }
+  dialog {
+    padding: 16px;
+  }
+  .labgrid > div + div {
+    max-height: none;
+  }
+  .labgrid .line {
+    padding: 7px 0;
+  }
+  .pagehead > div {
+    gap: 9px;
+  }
+}
+@media (max-width: 410px) {
+  .pagehead > div .plain svg {
+    display: none;
+  }
+  .pagehead > div .button {
+    font-size: 11px;
+    padding: 6px 7px;
+  }
+  .pagehead > div .plain {
+    font-size: 11px;
+  }
+}

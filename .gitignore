@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-local/
+.env*
+!.env.example
+*.log
+*.db*
+*.sqlite*
+coverage/
+playwright-report/
+test-results/
+.local/
+.DS_Store
+*.gguf
+*.tsbuildinfo

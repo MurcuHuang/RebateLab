@@ -1,0 +1,46 @@
+{
+  "name": "rebatelab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.14"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "start": "node server/main.ts",
+    "test": "node --test tests/*.test.ts",
+    "eval": "node scripts/evaluate.ts",
+    "bench": "node scripts/bench.ts",
+    "e2e": "playwright test",
+    "format": "prettier --write src server scripts tests *.ts *.json index.html",
+    "check": "prettier --check src server scripts tests *.ts *.json index.html",
+    "inspect": "node scripts/inspect.ts",
+    "build:local": "vite build --mode connected --outDir dist-local",
+    "local": "npm run build:local && npm start",
+    "report": "node scripts/report.ts",
+    "smoke": "node scripts/smoke.ts",
+    "capture": "node scripts/capture.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "6.0.0",
+    "@fontsource-variable/space-grotesk": "6.0.0",
+    "@fontsource/ibm-plex-mono": "6.0.0",
+    "lucide-react": "1.96.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}

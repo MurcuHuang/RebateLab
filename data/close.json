@@ -1,0 +1,18 @@
+{
+  "agency": "Cobalt Media",
+  "region": "AU",
+  "periodEnd": "2026-09-30",
+  "certifiedThrough": "2026-12-31",
+  "claimCents": 1224000,
+  "note": "September closed before INV-8841 landed. Please count the extra $12,000 in our quarter.",
+  "ledger": [
+    {"id":"AU-701","label":"July media","cents":13500000},
+    {"id":"AU-812","label":"August media","cents":12800000},
+    {"id":"AU-930","label":"September media","cents":14100000},
+    {"id":"CR-07","label":"Credit note","cents":-800000}
+  ],
+  "register": [
+    {"id":"AU-930","delivered":"2026-09-23","posted":"2026-09-30","cents":14100000,"settled":true},
+    {"id":"INV-8841","delivered":"2026-09-29","posted":"2026-10-02","cents":1200000,"settled":true}
+  ]
+}

@@ -1,0 +1,165 @@
+.eval-top {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.meter {
+  display: grid;
+  grid-template-columns: 100px 1fr 64px;
+  gap: 16px;
+  align-items: center;
+  width: 100%;
+  margin: 16px 0;
+  font-size: 13px;
+  text-align: left;
+  padding: 9px;
+  border-radius: 7px;
+}
+.meter[aria-pressed="true"] {
+  color: var(--blue);
+  background: var(--soft);
+}
+.meter span {
+  height: 13px;
+  background: #e8ebf3;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.meter i {
+  display: block;
+  height: 100%;
+  background: #5568ea;
+  border-radius: 4px;
+}
+.meter.baseline i {
+  background: #96a3b8;
+}
+.meter strong {
+  text-align: right;
+}
+.findings {
+  overflow: hidden;
+}
+.findings .sectionhead {
+  padding: 18px 22px 10px;
+}
+.filters select {
+  padding: 7px 10px;
+  font-size: 13px;
+}
+.filters label {
+  font-size: 13px;
+  cursor: pointer;
+}
+.filters input {
+  vertical-align: middle;
+  accent-color: var(--blue);
+}
+.comparison {
+  padding: 4px 22px 20px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.pred {
+  display: grid;
+  grid-template-columns: 100px 2.8fr repeat(3, 1fr);
+  align-items: center;
+  padding: 15px 22px;
+  border-top: 1px solid var(--border);
+  gap: 22px;
+  font-size: 13px;
+}
+.pred small {
+  display: block;
+  font: 11px Inter;
+  margin-top: 5px;
+}
+.pred mark {
+  background: #e8ecff;
+  color: #203e97;
+}
+.labels {
+  font-size: 12px;
+  background: #f9faff;
+  color: var(--muted);
+}
+.correct {
+  color: var(--teal);
+}
+.miss {
+  color: #ab4a16;
+  font-weight: 580;
+}
+.eval-note {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  justify-content: space-between;
+  margin: 18px 0;
+  font-size: 13px;
+}
+.eval-note .link {
+  flex-shrink: 0;
+}
+.findings p {
+  padding: 18px;
+}
+@media (max-width: 850px) {
+  .eval-top {
+    grid-template-columns: 1fr;
+  }
+  .pred {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  .labels {
+    display: none;
+  }
+  .pred span[data-label]:before {
+    content: attr(data-label);
+    display: inline-block;
+    width: 110px;
+    color: var(--muted);
+  }
+  .pred small {
+    display: inline-block;
+    margin-left: 12px;
+  }
+  .meter {
+    font-size: 12px;
+    gap: 8px;
+    grid-template-columns: 86px 1fr 54px;
+  }
+  .findings .sectionhead,
+  .eval-note {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+
+.pair-links {
+  padding: 0 22px 6px;
+  font-size: 13px;
+}
+.pair-links button {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.filters {
+  flex-wrap: wrap;
+}
+@media (min-width: 851px) {
+  .pred {
+    grid-template-columns: 88px 2.8fr repeat(4, 1fr);
+    gap: 14px;
+  }
+}
+@media (max-width: 520px) {
+  .filters select {
+    max-width: 145px;
+    font-size: 12px;
+    padding: 7px 4px;
+  }
+}

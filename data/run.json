@@ -1,0 +1,537 @@
+{
+  "provider": "ollama",
+  "model": "rebatelab-qwen35:2b",
+  "started": "2026-12-26T10:39:53.167Z",
+  "finished": "2026-12-26T10:40:06.311Z",
+  "fingerprint": "3dbe1cadaf2b0f3baf4d7ae58e5345c38ce38d6eaaf896ac0017bed0ee31c232",
+  "rows": [
+    {
+      "id": "RL-1042",
+      "prediction": {
+        "topic": "duplicate",
+        "quote": "Please count the extra $12,000 in our quarter."
+      },
+      "input": 184,
+      "output": 33,
+      "error": null,
+      "ms": 3913
+    },
+    {
+      "id": "RL-1039",
+      "prediction": {
+        "topic": "credit",
+        "quote": "Nos descontaron un reembolso que ya se había anulado"
+      },
+      "input": 180,
+      "output": 30,
+      "error": null,
+      "ms": 227
+    },
+    {
+      "id": "RL-1036",
+      "prediction": {
+        "topic": "credential",
+        "quote": "Unser Partnerzertifikat wurde im August verlängert. Warum fehlt die Freigabe?"
+      },
+      "input": 178,
+      "output": 38,
+      "error": null,
+      "ms": 235
+    },
+    {
+      "id": "RL-1032",
+      "prediction": {
+        "topic": "rate",
+        "quote": "Why are we still on the lower rate?"
+      },
+      "input": 176,
+      "output": 27,
+      "error": null,
+      "ms": 211
+    },
+    {
+      "id": "RL-1027",
+      "prediction": {
+        "topic": "duplicate",
+        "quote": "A mesma campanha entrou duas vezes no total."
+      },
+      "input": 172,
+      "output": 27,
+      "error": null,
+      "ms": 208
+    },
+    {
+      "id": "RL-1021",
+      "prediction": {
+        "topic": "unclear",
+        "quote": "上期的结果好像不太对"
+      },
+      "input": 172,
+      "output": 26,
+      "error": null,
+      "ms": 197
+    },
+    {
+      "id": "A07",
+      "prediction": {
+        "topic": "invoice",
+        "quote": "One invoice is missing from July."
+      },
+      "input": 165,
+      "output": 25,
+      "error": null,
+      "ms": 196
+    },
+    {
+      "id": "A08",
+      "prediction": {
+        "topic": "credit",
+        "quote": "Why does this credit still reduce our eligible spend?"
+      },
+      "input": 168,
+      "output": 28,
+      "error": null,
+      "ms": 198
+    },
+    {
+      "id": "A09",
+      "prediction": {
+        "topic": "credential",
+        "quote": "Our certification is valid for this entire quarter."
+      },
+      "input": 167,
+      "output": 27,
+      "error": null,
+      "ms": 177
+    },
+    {
+      "id": "A10",
+      "prediction": {
+        "topic": "rate",
+        "quote": "Does the 3% tier start exactly at 400k?"
+      },
+      "input": 173,
+      "output": 33,
+      "error": null,
+      "ms": 211
+    },
+    {
+      "id": "A11",
+      "prediction": {
+        "topic": "duplicate",
+        "quote": "Please remove the duplicate booking."
+      },
+      "input": 164,
+      "output": 24,
+      "error": null,
+      "ms": 179
+    },
+    {
+      "id": "A12",
+      "prediction": {
+        "topic": "unclear",
+        "quote": "Can you check this for me?"
+      },
+      "input": 165,
+      "output": 26,
+      "error": null,
+      "ms": 180
+    },
+    {
+      "id": "A13",
+      "prediction": {
+        "topic": "invoice",
+        "quote": "missing the final insertion order"
+      },
+      "input": 172,
+      "output": 24,
+      "error": null,
+      "ms": 176
+    },
+    {
+      "id": "A14",
+      "prediction": {
+        "topic": "credit",
+        "quote": "just an incorrect reversal"
+      },
+      "input": 168,
+      "output": 23,
+      "error": null,
+      "ms": 188
+    },
+    {
+      "id": "A15",
+      "prediction": {
+        "topic": "rate",
+        "quote": "The rate is fine. Our partner badge was renewed last week but still shows expired."
+      },
+      "input": 175,
+      "output": 35,
+      "error": null,
+      "ms": 221
+    },
+    {
+      "id": "A16",
+      "prediction": {
+        "topic": "rate",
+        "quote": "Our invoice is correct. Please explain the percentage applied."
+      },
+      "input": 169,
+      "output": 29,
+      "error": null,
+      "ms": 193
+    },
+    {
+      "id": "A17",
+      "prediction": {
+        "topic": "duplicate",
+        "quote": "Two rows share a single transaction ID. We only ran one placement."
+      },
+      "input": 172,
+      "output": 32,
+      "error": null,
+      "ms": 208
+    },
+    {
+      "id": "A18",
+      "prediction": {
+        "topic": "unclear",
+        "quote": "The statement looks weird and we need to close the month."
+      },
+      "input": 170,
+      "output": 31,
+      "error": null,
+      "ms": 212
+    },
+    {
+      "id": "A19",
+      "prediction": {
+        "topic": "invoice",
+        "quote": "补录的广告费没有计入本季度"
+      },
+      "input": 169,
+      "output": 27,
+      "error": null,
+      "ms": 184
+    },
+    {
+      "id": "A20",
+      "prediction": {
+        "topic": "credit",
+        "quote": "退款已撤销，请把这笔扣减冲回。"
+      },
+      "input": 169,
+      "output": 30,
+      "error": null,
+      "ms": 233
+    },
+    {
+      "id": "A21",
+      "prediction": {
+        "topic": "credential",
+        "quote": "资质证书已经续期，系统里还是过期状态。"
+      },
+      "input": 169,
+      "output": 30,
+      "error": null,
+      "ms": 209
+    },
+    {
+      "id": "A22",
+      "prediction": {
+        "topic": "rate",
+        "quote": "刚好达到四十万，应该用哪个返点档位？"
+      },
+      "input": 170,
+      "output": 31,
+      "error": null,
+      "ms": 208
+    },
+    {
+      "id": "A23",
+      "prediction": {
+        "topic": "duplicate",
+        "quote": "同一笔消耗被算了两遍，需要去重。"
+      },
+      "input": 170,
+      "output": 31,
+      "error": null,
+      "ms": 200
+    },
+    {
+      "id": "A24",
+      "prediction": {
+        "topic": "rate",
+        "quote": "rate"
+      },
+      "input": 169,
+      "output": 20,
+      "error": null,
+      "ms": 155
+    },
+    {
+      "id": "A25",
+      "prediction": {
+        "topic": "invoice",
+        "quote": "Falta una factura de septiembre en el resumen."
+      },
+      "input": 168,
+      "output": 28,
+      "error": null,
+      "ms": 191
+    },
+    {
+      "id": "A26",
+      "prediction": {
+        "topic": "credit",
+        "quote": "La factura está bien, el problema es la nota de crédito."
+      },
+      "input": 171,
+      "output": 31,
+      "error": null,
+      "ms": 191
+    },
+    {
+      "id": "A27",
+      "prediction": {
+        "topic": "credential",
+        "quote": "Ya renovamos la acreditación, pero todavía figura vencida."
+      },
+      "input": 171,
+      "output": 31,
+      "error": null,
+      "ms": 201
+    },
+    {
+      "id": "A28",
+      "prediction": {
+        "topic": "rate",
+        "quote": "¿Por qué no aplicaron el porcentaje del tramo superior?"
+      },
+      "input": 171,
+      "output": 31,
+      "error": null,
+      "ms": 202
+    },
+    {
+      "id": "A29",
+      "prediction": {
+        "topic": "duplicate",
+        "quote": "El mismo gasto aparece dos veces con referencias distintas."
+      },
+      "input": 169,
+      "output": 29,
+      "error": null,
+      "ms": 192
+    },
+    {
+      "id": "A30",
+      "prediction": {
+        "topic": "unclear",
+        "quote": "Necesitamos ayuda con este cierre."
+      },
+      "input": 167,
+      "output": 28,
+      "error": null,
+      "ms": 175
+    },
+    {
+      "id": "A31",
+      "prediction": {
+        "topic": "invoice",
+        "quote": "Die letzte Rechnung fehlt in der Abrechnung."
+      },
+      "input": 167,
+      "output": 27,
+      "error": null,
+      "ms": 185
+    },
+    {
+      "id": "A32",
+      "prediction": {
+        "topic": "credit",
+        "quote": "Die Gutschrift wurde storniert und sollte nicht abgezogen werden."
+      },
+      "input": 174,
+      "output": 34,
+      "error": null,
+      "ms": 215
+    },
+    {
+      "id": "A33",
+      "prediction": {
+        "topic": "credential",
+        "quote": "Die Agenturzulassung ist bis Dezember gültig."
+      },
+      "input": 169,
+      "output": 29,
+      "error": null,
+      "ms": 193
+    },
+    {
+      "id": "A34",
+      "prediction": {
+        "topic": "rate",
+        "quote": "Welcher Prozentsatz gilt genau an der Umsatzgrenze?"
+      },
+      "input": 171,
+      "output": 31,
+      "error": null,
+      "ms": 195
+    },
+    {
+      "id": "A35",
+      "prediction": {
+        "topic": "duplicate",
+        "quote": "Die Buchung wurde doppelt erfasst."
+      },
+      "input": 165,
+      "output": 25,
+      "error": null,
+      "ms": 178
+    },
+    {
+      "id": "A36",
+      "prediction": {
+        "topic": "unclear",
+        "quote": "Bitte prüfen Sie das Ergebnis noch einmal."
+      },
+      "input": 166,
+      "output": 27,
+      "error": null,
+      "ms": 191
+    },
+    {
+      "id": "A37",
+      "prediction": {
+        "topic": "invoice",
+        "quote": "O gasto do último dia não aparece no extrato."
+      },
+      "input": 169,
+      "output": 29,
+      "error": null,
+      "ms": 194
+    },
+    {
+      "id": "A38",
+      "prediction": {
+        "topic": "credit",
+        "quote": "O estorno foi cancelado. Ainda há um desconto no saldo."
+      },
+      "input": 172,
+      "output": 32,
+      "error": null,
+      "ms": 217
+    },
+    {
+      "id": "A39",
+      "prediction": {
+        "topic": "credential",
+        "quote": "A certificação foi renovada no mês passado."
+      },
+      "input": 168,
+      "output": 28,
+      "error": null,
+      "ms": 190
+    },
+    {
+      "id": "A40",
+      "prediction": {
+        "topic": "rate",
+        "quote": "Atingimos a faixa maior, mas o percentual não mudou."
+      },
+      "input": 172,
+      "output": 32,
+      "error": null,
+      "ms": 198
+    },
+    {
+      "id": "A41",
+      "prediction": {
+        "topic": "duplicate",
+        "quote": "Só houve uma compra, porém há dois lançamentos idênticos."
+      },
+      "input": 174,
+      "output": 34,
+      "error": null,
+      "ms": 206
+    },
+    {
+      "id": "A42",
+      "prediction": {
+        "topic": "unclear",
+        "quote": "Pode conferir o resultado deste trimestre?"
+      },
+      "input": 166,
+      "output": 27,
+      "error": null,
+      "ms": 191
+    },
+    {
+      "id": "A43",
+      "prediction": {
+        "topic": "invoice",
+        "quote": "invoice"
+      },
+      "input": 172,
+      "output": 20,
+      "error": null,
+      "ms": 155
+    },
+    {
+      "id": "A44",
+      "prediction": {
+        "topic": "rate",
+        "quote": "refund was voided"
+      },
+      "input": 171,
+      "output": 23,
+      "error": null,
+      "ms": 162
+    },
+    {
+      "id": "A45",
+      "prediction": {
+        "topic": "credential",
+        "quote": "Did you get the new accreditation paperwork?"
+      },
+      "input": 173,
+      "output": 26,
+      "error": null,
+      "ms": 183
+    },
+    {
+      "id": "A46",
+      "prediction": {
+        "topic": "credit",
+        "quote": "The credit is correct. It's the rebate band that looks wrong."
+      },
+      "input": 172,
+      "output": 32,
+      "error": null,
+      "ms": 212
+    },
+    {
+      "id": "A47",
+      "prediction": {
+        "topic": "duplicate",
+        "quote": "The last invoice isn't missing. It was posted twice."
+      },
+      "input": 170,
+      "output": 30,
+      "error": null,
+      "ms": 207
+    },
+    {
+      "id": "A48",
+      "prediction": {
+        "topic": "credential",
+        "quote": "Why is the certificate expired and why did you ignore our refund?"
+      },
+      "input": 171,
+      "output": 31,
+      "error": null,
+      "ms": 198
+    }
+  ]
+}
